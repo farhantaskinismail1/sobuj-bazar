@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Next.js build output
+.next/
+
+# Local environment files and secrets
+.env*
+!.env.example
+secrets/
+.secrets/
+*.pem
+*.key
+*.p12
+*.pfx
+*credentials*.json
+*service-account*.json
+*service_account*.json
+.git-credentials
+
+# TypeScript build cache
+*.tsbuildinfo
+
+# Cloudflare tunnel executable
+cloudflared.exe
